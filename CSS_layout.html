@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Float Layout</title>
+    <style>
+      * {
+        margin: 0;
+      }
+      header {
+        background-color: blueviolet;
+        color: white;
+        text-align: center;
+        padding: 30px;
+        font-size: larger;
+      }
+      nav {
+        background-color: yellowgreen;
+        height: 400px;
+        width: 30%;
+        float: left;
+      }
+      ul {
+        list-style-type: none;
+      }
+      article {
+        background-color: skyblue;
+        height: 400px;
+        width: 40%;
+        float: left;
+      }
+
+      aside {
+        background-color: pink;
+        height: 400px;
+        width: 30%;
+        float: left;
+      }
+      footer {
+        text-align: center;
+        background-color: gray;
+        clear: both;
+      }
+
+      @media screen and(max-width: 800px) {
+        article,
+        aside {
+          width: 200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>cities</h1>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="">Londan</a></li>
+        <li><a href="">Paris</a></li>
+        <li><a href="">India</a></li>
+      </ul>
+    </nav>
+    <div>
+      <article>
+        <h1>London</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam, aut
+          dolore! Dignissimos repellendus aliquam vero ipsa ad rerum aperiam
+          sapiente?
+        </p>
+      </article>
+      <aside>
+        <h1>India</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam, aut
+          dolore! Dignissimos repellendus aliquam vero ipsa ad rerum aperiam
+          sapiente?
+        </p>
+      </aside>
+    </div>
+
+    <footer>
+      <h4>Footer Cont.</h4>
+    </footer>
+  </body>
+</html>
